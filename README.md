@@ -15,3 +15,5 @@
 ## ▶️ Як запустити
 1. Клонувати репозиторій:
    ```bash
+   git clone https://github.com/v-ovdiichuk/currency_parser.git
+   cd currency_parser
